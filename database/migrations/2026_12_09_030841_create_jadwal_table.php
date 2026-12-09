@@ -14,7 +14,7 @@ return new class extends Migration
         Schema::create('jadwal', function (Blueprint $table) {
             $table->id();
             $table->foreignId('bus_id')->constrained('bus');
-            $table->timestamp('keberangkatan');
+            $table->timestamp('waktu_keberangkatan');
         });
     }
 
